@@ -13,3 +13,9 @@ gh release create v0.9.4 farmora.apk \
   --repo Magatijoel9620/farmora-downloads \
   --title "Farmora v0.9.4" \
   --notes "Farmora v0.9.4 — UI/UX improvements, refinements and bug fixes."
+
+
+# Confirm 
+gh release view v0.9.4 \
+  --repo Magatijoel9620/farmora-downloads \
+  --json name,tagName,url,assets
