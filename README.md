@@ -1,11 +1,15 @@
+# Farmora Android Downloads — v0.9.4
+
 flutter pub get
 flutter analyze
 flutter test
 flutter build apk --release
 
+# Rename generated APK
 cp build/app/outputs/flutter-apk/app-release.apk farmora.apk
 
-gh release create vX.Y.Z farmora.apk \
+# Create GitHub release
+gh release create v0.9.4 farmora.apk \
   --repo Magatijoel9620/farmora-downloads \
-  --title "Farmora vX.Y.Z" \
-  --notes "Describe changes and fixes."
+  --title "Farmora v0.9.4" \
+  --notes "Farmora v0.9.4 — UI/UX improvements, refinements and bug fixes."
